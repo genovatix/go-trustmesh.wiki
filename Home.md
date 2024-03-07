@@ -20,7 +20,7 @@ TrustMesh is an ambitious project designed to redefine how we think about digita
 Follow these steps to get started with TrustMesh, whether you're looking to develop DApps, contribute to the network's infrastructure, or simply explore its capabilities.
 
 ```bash
-git clone https://github.com/yourorganization/trustmesh.git
+git clone https://github.com/genovatix/trustmesh.git
 cd trustmesh
 # Follow setup instructions specific to your environment
 ```
